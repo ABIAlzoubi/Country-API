@@ -30,8 +30,6 @@ namespace CountryTask.API.Controllers
                     return NoContent();
                 }
                 return Ok(result);
-
-
             }
             catch {
                 return BadRequest("Failed to Load Countries");
